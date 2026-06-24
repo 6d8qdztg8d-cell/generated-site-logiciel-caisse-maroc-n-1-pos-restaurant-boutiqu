@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Logiciel Caisse Maroc N°1 - QuickCom</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #0F0F0E;
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', Helvetica, Arial, sans-serif;
+            max-width: 430px;
+            margin: 0 auto;
+            padding: env(safe-area-inset, 20px);
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            background-color: #C8FF00;
+            color: #0F0F0E;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.04);
+            border-radius: 14px;
+            padding: 4px 8px;
+            font-size: 0.8em;
+        }
+
+        .hero {
+            background-color: rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            box-shadow: 0 0 80px rgba(200, 255, 0, 0.1);
+        }
+
+        .hero h1 {
+            margin: 0;
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .button-primary {
+            background-color: #C8FF00;
+            color: #0F0F0E;
+        }
+
+        .button-secondary {
+            background-color: #1A1A19;
+            color: white;
+        }
+
+        .button:hover {
+            filter: brightness(1.1);
+        }
+
+        .info-cards {
+            display: grid;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 10px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        .about {
+            background-color: rgba(255, 255, 255, 0.04);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            padding: 20px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .social-link {
+            background-color: #C8FF00;
+            color: #0F0F0E;
+            border-radius: 20px;
+            padding: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .social-link:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="avatar">QM</div>
+        <h2>Logiciel Caisse Maroc N°1 - QuickCom</h2>
+        <span class="badge">POS Solutions</span>
+    </header>
+
+    <section class="hero fade-in">
+        <h1 style="font-size: 2em">Revolutionize Your Business</h1>
+        <p>The top POS for Restaurants, Boutiques, & Salons</p>
+    </section>
+
+    <section class="buttons">
+        <button class="button button-primary">Get Started</button>
+        <button class="button button-secondary">Learn More</button>
+    </section>
+
+    <section class="info-cards">
+        <div class="card">
+            <p><span>📍</span> <a href="https://maps.google.com" target="_blank" rel="noopener" style="color: #C8FF00;">Visit us on Google Maps</a></p>
+        </div>
+        <div class="card">
+            <p>🕒 9:00 AM - 8:00 PM, Mon-Sat</p>
+        </div>
+        <div class="card">
+            <p>📞 +212 123 456 789 | <span>Email: info@quickcom.ma</span></p>
+        </div>
+    </section>
+
+    <section class="about fade-in">
+        <p>QuickCom is dedicated to providing the best POS solutions for restaurants, boutiques, and salons across Morocco. Our systems are streamlined for efficiency and ease of use, ensuring your business operates smoothly.</p>
+    </section>
+
+    <section class="social-links">
+        <a href="https://facebook.com" target="_blank" rel="noopener" class="social-link">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link">Twitter</a>
+    </section>
+
+    <footer>
+        <p>Powered by DigitalFrame</p>
+    </footer>
+</body>
+
+</html>
